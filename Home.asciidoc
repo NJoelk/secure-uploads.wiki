@@ -1,0 +1,4 @@
+Welcome to the secure-uploads wiki!
+
+I am going to be posting what's happened with this project and what I'm looking to do!
+And I'll be glad to listen to your suggestions via email or on the https://wordpress.org/plugins/secure-uploads/support[WordPress plugin forum].
